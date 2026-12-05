@@ -1,0 +1,7 @@
+#ifndef MODULE2_RESOURCE_H
+#define MODULE2_RESOURCE_H
+
+#define IDD_DIALOG_MOD2 102
+#define IDC_EDIT_TEXT 1002
+
+#endif

@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\женя\\desktop\\ооп_для_маріни\\lab1\\lab1\\lab1.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\женя\\desktop\\ооп_для_маріни\\lab1\\lab1\\resource.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

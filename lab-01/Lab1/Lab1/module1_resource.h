@@ -1,0 +1,7 @@
+#ifndef MODULE1_RESOURCE_H
+#define MODULE1_RESOURCE_H
+
+#define IDD_DIALOG_MOD1 101
+#define IDC_LIST_GROUPS 1001
+
+#endif 
