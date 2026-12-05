@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\женя\\source\\repos\\lab3\\lab3\\lab3.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\женя\\source\\repos\\lab3\\lab3\\resource.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
