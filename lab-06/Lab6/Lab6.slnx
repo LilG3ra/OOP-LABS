@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab6/Lab6.vcxproj" Id="242cea88-6632-48b6-a854-09c498f29ab2">
+    <BuildDependency Project="Object2/Object2.vcxproj" />
+    <BuildDependency Project="Object3/Object3.vcxproj" />
+  </Project>
+  <Project Path="Object2/Object2.vcxproj" Id="dd567627-9cdf-423c-a897-ef3d60d00bf5" />
+  <Project Path="Object3/Object3.vcxproj" Id="d38c05ac-e081-4cb4-a4cb-6ed575634ff2" />
+</Solution>
