@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "D:\\Маріна\\ООП МАРІНА\\ООП_6\\Lab6\\Object3\\obj\\x64\\Debug\\Resource.obj",
+            "outputs": [
+                "D:\\Маріна\\ООП МАРІНА\\ООП_6\\Lab6\\Object3\\obj\\x64\\Debug\\Resource.h.obj.dt.module.json",
+                "D:\\Маріна\\ООП МАРІНА\\ООП_6\\Lab6\\Object3\\obj\\x64\\Debug\\Resource.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
